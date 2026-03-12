@@ -19,10 +19,13 @@ wrapped <- ((all_times_concat + ts_millis/2) %% ts_millis) - ts_millis/2
 mean(wrapped)
 sd(wrapped)
 
+pdf("figures/test.pdf")
 plot(all_times_concat, wrapped,
      main = sprintf("% s trial phases", condition),
      xlab = "time (ms)",
      ylab = "ts mod 750 (ms)",
      ylim = c(-375, 375),
      pch = 16)
+dev.off()
+
 
