@@ -12,7 +12,8 @@ This repository contains code for analyzing feedback from a rhythm tapping test 
 
 ### Dependencies
 
-- Tidyverse
+- tidyverse
+- ggthemes
 
 ## Data
 
