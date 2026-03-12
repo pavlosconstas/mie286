@@ -7,7 +7,8 @@ tapping test performed on 24 EngSci Common Room students.
 
 ### Dependencies
 
--   Tidyverse
+-   tidyverse
+-   ggthemes
 
 ## Data
 
