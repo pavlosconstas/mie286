@@ -2,7 +2,7 @@ library(tidyverse)
 library(ggthemes)
 
 condition <- "auditory"
-participant_id <- "02bfd013-472b-4367-875c-dafe383ccb19"
+participant_id <- "3"
 freq <- 80  # BPM
 ts_millis <- 60/freq * 1000
 
@@ -43,3 +43,4 @@ plot <- plot_data %>%
 
 print(plot)
 ggsave("figures/test.pdf", plot, width = 9, height = 6, dpi = 300)
+
